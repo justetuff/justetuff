@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**justetuff/justetuff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# POLAK
 
-Here are some ideas to get you started:
+**Developer in progress.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building projects, learning new technologies and exploring software development.
+
+---
+
+### ABOUT
+
+- Roblox Studio development
+- Python projects
+- Desktop applications
+- Cybersecurity projects
+
+### TECHNOLOGIES
+
+Python · Lua · C++ · Git
+
+### PROJECTS
+
+| Project | Description |
+|---|---|
+| Dev & Defend | Discord security bot |
+| THE LAST INN | Roblox horror game |
+| Orby | Desktop application |
+
+---
+
+*Less talk. More code.*
